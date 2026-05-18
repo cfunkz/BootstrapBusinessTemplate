@@ -51,7 +51,7 @@
                         <h1 class="hero-title">Drive in Comfort,<br>Arrive in Style</h1>
                         <p class="hero-sub">Choose from our wide selection of vehicles for any occasion.</p>
                         <div class="d-flex gap-3 justify-content-center flex-wrap">
-                            <a href="#services" class="btn-hero-accent">Explore Fleet</a>
+                            <a href="#services" class="btn-hero-fill">Explore Fleet</a>
                             <a href="#contact" class="btn-hero-ghost">Get a Quote</a>
                         </div>
                     </div>
@@ -63,7 +63,7 @@
                         <h1 class="hero-title">Rentals Across<br>Europe</h1>
                         <p class="hero-sub">Available in the UK, France and Belgium with flexible rental terms.</p>
                         <div class="d-flex gap-3 justify-content-center flex-wrap">
-                            <a href="#branches" class="btn-hero-accent">Find a Branch</a>
+                            <a href="#branches" class="btn-hero-fill">Find a Branch</a>
                             <a href="#contact" class="btn-hero-ghost">Get a Quote</a>
                         </div>
                     </div>
@@ -87,109 +87,121 @@
             </div>
             <div class="row g-4">
 
-                <div class="col-md-6 col-lg-3">
+                <!-- Economy -->
+                <div class="col-md-6 col-lg-3 d-flex">
                     <div class="service-card">
                         <img src="img/service1.jpg" alt="Economy">
-                        <div class="p-4">
+                        <div class="card-inner">
                             <h5 class="card-name">Economy</h5>
-                            <p class="card-desc">Affordable and efficient for city driving.</p>
+                            <p class="card-desc">Affordable and efficient for everyday city driving.</p>
                             <div class="specs-table mb-3">
-                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.0L</span></div>
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.0L Petrol</span></div>
+                                <div class="spec-row"><span class="spec-label">Transmission</span><span class="spec-value">Manual</span></div>
+                                <div class="spec-row"><span class="spec-label">Seats</span><span class="spec-value">5</span></div>
                                 <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">35 / 45</span></div>
-                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">10,000 KM</span></div>
-                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
                             </div>
                             <div class="pricing-block mb-3">
-                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
                                     <span class="days-label" id="dayService1">1 Day</span>
                                     <span class="price-display" id="priceService1">£35.00</span>
                                 </div>
                                 <input type="range" class="form-range" id="daySlider1" min="1" max="30" value="1">
                             </div>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
-                                <a href="mailto:email@email.com?subject=Economy Car Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            <div class="card-actions">
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn-card-outline flex-fill" data-bs-toggle="modal" data-bs-target="#modalEconomy">Details</button>
+                                    <a href="mailto:email@email.com?subject=Economy Car Inquiry" class="btn-card-fill flex-fill">Quote</a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3">
+                <!-- Compact -->
+                <div class="col-md-6 col-lg-3 d-flex">
                     <div class="service-card">
                         <img src="img/service2.jpg" alt="Compact">
-                        <div class="p-4">
+                        <div class="card-inner">
                             <h5 class="card-name">Compact</h5>
                             <p class="card-desc">Versatile and comfortable for all journeys.</p>
                             <div class="specs-table mb-3">
-                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.4L</span></div>
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.4L Petrol</span></div>
+                                <div class="spec-row"><span class="spec-label">Transmission</span><span class="spec-value">Manual</span></div>
+                                <div class="spec-row"><span class="spec-label">Seats</span><span class="spec-value">5</span></div>
                                 <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">30 / 40</span></div>
-                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">15,000 KM</span></div>
-                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
                             </div>
                             <div class="pricing-block mb-3">
-                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
                                     <span class="days-label" id="dayService2">1 Day</span>
                                     <span class="price-display" id="priceService2">£50.00</span>
                                 </div>
                                 <input type="range" class="form-range" id="daySlider2" min="1" max="30" value="1">
                             </div>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
-                                <a href="mailto:email@email.com?subject=Compact Car Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            <div class="card-actions">
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn-card-outline flex-fill" data-bs-toggle="modal" data-bs-target="#modalCompact">Details</button>
+                                    <a href="mailto:email@email.com?subject=Compact Car Inquiry" class="btn-card-fill flex-fill">Quote</a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3">
+                <!-- SUV -->
+                <div class="col-md-6 col-lg-3 d-flex">
                     <div class="service-card">
                         <img src="img/service3.jpg" alt="SUV">
-                        <div class="p-4">
+                        <div class="card-inner">
                             <h5 class="card-name">SUV</h5>
-                            <p class="card-desc">Spacious and powerful for longer trips.</p>
+                            <p class="card-desc">Spacious and powerful for longer road trips.</p>
                             <div class="specs-table mb-3">
-                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.5L</span></div>
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.5L Petrol</span></div>
+                                <div class="spec-row"><span class="spec-label">Transmission</span><span class="spec-value">Automatic</span></div>
+                                <div class="spec-row"><span class="spec-label">Seats</span><span class="spec-value">7</span></div>
                                 <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">30 / 40</span></div>
-                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">12,000 KM</span></div>
-                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
                             </div>
                             <div class="pricing-block mb-3">
-                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
                                     <span class="days-label" id="dayService3">1 Day</span>
                                     <span class="price-display" id="priceService3">£55.00</span>
                                 </div>
                                 <input type="range" class="form-range" id="daySlider3" min="1" max="30" value="1">
                             </div>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
-                                <a href="mailto:email@email.com?subject=SUV Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            <div class="card-actions">
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn-card-outline flex-fill" data-bs-toggle="modal" data-bs-target="#modalSuv">Details</button>
+                                    <a href="mailto:email@email.com?subject=SUV Inquiry" class="btn-card-fill flex-fill">Quote</a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3">
+                <!-- Premium -->
+                <div class="col-md-6 col-lg-3 d-flex">
                     <div class="service-card">
                         <img src="img/service4.jpg" alt="Premium">
-                        <div class="p-4">
+                        <div class="card-inner">
                             <h5 class="card-name">Premium</h5>
-                            <p class="card-desc">Luxury experience for business or leisure.</p>
+                            <p class="card-desc">Luxury experience for business or leisure travel.</p>
                             <div class="specs-table mb-3">
-                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.4L</span></div>
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.4L Petrol</span></div>
+                                <div class="spec-row"><span class="spec-label">Transmission</span><span class="spec-value">Automatic</span></div>
+                                <div class="spec-row"><span class="spec-label">Seats</span><span class="spec-value">5</span></div>
                                 <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">29 / 37</span></div>
-                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">9,000 KM</span></div>
-                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
                             </div>
                             <div class="pricing-block mb-3">
-                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
                                     <span class="days-label" id="dayService4">1 Day</span>
                                     <span class="price-display" id="priceService4">£60.00</span>
                                 </div>
                                 <input type="range" class="form-range" id="daySlider4" min="1" max="30" value="1">
                             </div>
-                            <div class="d-flex gap-2">
-                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
-                                <a href="mailto:email@email.com?subject=Premium Car Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            <div class="card-actions">
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn-card-outline flex-fill" data-bs-toggle="modal" data-bs-target="#modalPremium">Details</button>
+                                    <a href="mailto:email@email.com?subject=Premium Car Inquiry" class="btn-card-fill flex-fill">Quote</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -214,7 +226,7 @@
                         <div class="p-4">
                             <h5 class="branch-name"><i class="bi bi-geo-alt-fill me-2"></i>UK — London</h5>
                             <p class="branch-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
-                            <a href="https://www.google.com/maps/place/London,+UK" class="btn btn-sm btn-outline-light">View on Map</a>
+                            <a href="https://www.google.com/maps/place/London,+UK" class="btn-branch">View on Map</a>
                         </div>
                     </div>
                 </div>
@@ -225,7 +237,7 @@
                         <div class="p-4">
                             <h5 class="branch-name"><i class="bi bi-geo-alt-fill me-2"></i>France — Paris</h5>
                             <p class="branch-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
-                            <a href="https://www.google.com/maps/place/Paris,+France" class="btn btn-sm btn-outline-light">View on Map</a>
+                            <a href="https://www.google.com/maps/place/Paris,+France" class="btn-branch">View on Map</a>
                         </div>
                     </div>
                 </div>
@@ -236,7 +248,7 @@
                         <div class="p-4">
                             <h5 class="branch-name"><i class="bi bi-geo-alt-fill me-2"></i>Belgium — Brussels</h5>
                             <p class="branch-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
-                            <a href="https://www.google.com/maps/place/Brussels,+Belgium" class="btn btn-sm btn-outline-light">View on Map</a>
+                            <a href="https://www.google.com/maps/place/Brussels,+Belgium" class="btn-branch">View on Map</a>
                         </div>
                     </div>
                 </div>
@@ -273,7 +285,7 @@
                             </div>
                         </div>
                     </div>
-                    <a href="#contact" class="btn btn-accent">Get in Touch</a>
+                    <a href="#contact" class="btn-section-cta">Get in Touch</a>
                 </div>
                 <div class="col-lg-6">
                     <img src="img/about.jpg" alt="About Us" class="about-img rounded-3">
@@ -308,7 +320,7 @@
                             </select>
                         </div>
                         <div class="mb-4"><textarea class="form-control" rows="4" placeholder="Your message..."></textarea></div>
-                        <button type="submit" class="btn btn-accent w-100 py-3">Send Message</button>
+                        <button type="submit" class="btn-submit-form">Send Message</button>
                     </form>
                 </div>
             </div>
@@ -343,6 +355,311 @@
             <p class="text-center footer-copy mb-0">© 2024 Car Rentals. Designed by <a href="https://github.com/cfunkz" class="footer-credit">cFunkz</a></p>
         </div>
     </footer>
+
+    <!-- ── Car Detail Modals ─────────────────────────── -->
+
+    <!-- Economy Modal -->
+    <div class="modal fade" id="modalEconomy" tabindex="-1" aria-labelledby="modalEconomyLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content car-modal">
+                <div class="modal-header car-modal-header">
+                    <div>
+                        <h5 class="modal-title" id="modalEconomyLabel">Economy</h5>
+                        <p class="modal-subtitle">From <strong>£35</strong> / day</p>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <img src="img/service1.jpg" alt="Economy" class="modal-car-img">
+                    <div class="p-4">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Specifications</p>
+                                <div class="specs-table">
+                                    <div class="spec-row modal-spec"><span class="spec-label">Engine</span><span class="spec-value">1.0L Petrol</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Transmission</span><span class="spec-value">Manual</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Seats</span><span class="spec-value">5</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Doors</span><span class="spec-value">5</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Boot Space</span><span class="spec-value">250L</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Fuel Economy</span><span class="spec-value">35 MPG / 45 KPG</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Mileage</span><span class="spec-value">10,000 KM</span></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Included Features</p>
+                                <ul class="feature-list">
+                                    <li><i class="bi bi-check2"></i>Air Conditioning</li>
+                                    <li><i class="bi bi-check2"></i>Bluetooth Connectivity</li>
+                                    <li><i class="bi bi-check2"></i>USB Charging Port</li>
+                                    <li><i class="bi bi-check2"></i>Power Steering</li>
+                                    <li><i class="bi bi-check2"></i>Remote Central Locking</li>
+                                    <li><i class="bi bi-check2"></i>ABS Braking</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <p class="modal-section-label">Rental Rates</p>
+                            <div class="row g-3">
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">Per Day</div>
+                                        <div class="tier-price">£35</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">7+ Days</div>
+                                        <div class="tier-price">£24.50</div>
+                                        <div class="tier-save">Save 30%</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">28+ Days</div>
+                                        <div class="tier-price">£21</div>
+                                        <div class="tier-save">Save 40%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer car-modal-footer">
+                    <button type="button" class="btn-modal-close" data-bs-dismiss="modal">Close</button>
+                    <a href="mailto:email@email.com?subject=Economy Car Inquiry" class="btn-modal-quote">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Compact Modal -->
+    <div class="modal fade" id="modalCompact" tabindex="-1" aria-labelledby="modalCompactLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content car-modal">
+                <div class="modal-header car-modal-header">
+                    <div>
+                        <h5 class="modal-title" id="modalCompactLabel">Compact</h5>
+                        <p class="modal-subtitle">From <strong>£50</strong> / day</p>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <img src="img/service2.jpg" alt="Compact" class="modal-car-img">
+                    <div class="p-4">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Specifications</p>
+                                <div class="specs-table">
+                                    <div class="spec-row modal-spec"><span class="spec-label">Engine</span><span class="spec-value">1.4L Petrol</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Transmission</span><span class="spec-value">Manual</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Seats</span><span class="spec-value">5</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Doors</span><span class="spec-value">5</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Boot Space</span><span class="spec-value">280L</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Fuel Economy</span><span class="spec-value">30 MPG / 40 KPG</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Mileage</span><span class="spec-value">15,000 KM</span></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Included Features</p>
+                                <ul class="feature-list">
+                                    <li><i class="bi bi-check2"></i>Air Conditioning</li>
+                                    <li><i class="bi bi-check2"></i>Bluetooth Connectivity</li>
+                                    <li><i class="bi bi-check2"></i>USB Charging Port</li>
+                                    <li><i class="bi bi-check2"></i>Cruise Control</li>
+                                    <li><i class="bi bi-check2"></i>Parking Sensors</li>
+                                    <li><i class="bi bi-check2"></i>Alloy Wheels</li>
+                                    <li><i class="bi bi-check2"></i>ABS Braking</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <p class="modal-section-label">Rental Rates</p>
+                            <div class="row g-3">
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">Per Day</div>
+                                        <div class="tier-price">£50</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">7+ Days</div>
+                                        <div class="tier-price">£35</div>
+                                        <div class="tier-save">Save 30%</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">28+ Days</div>
+                                        <div class="tier-price">£30</div>
+                                        <div class="tier-save">Save 40%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer car-modal-footer">
+                    <button type="button" class="btn-modal-close" data-bs-dismiss="modal">Close</button>
+                    <a href="mailto:email@email.com?subject=Compact Car Inquiry" class="btn-modal-quote">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUV Modal -->
+    <div class="modal fade" id="modalSuv" tabindex="-1" aria-labelledby="modalSuvLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content car-modal">
+                <div class="modal-header car-modal-header">
+                    <div>
+                        <h5 class="modal-title" id="modalSuvLabel">SUV</h5>
+                        <p class="modal-subtitle">From <strong>£55</strong> / day</p>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <img src="img/service3.jpg" alt="SUV" class="modal-car-img">
+                    <div class="p-4">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Specifications</p>
+                                <div class="specs-table">
+                                    <div class="spec-row modal-spec"><span class="spec-label">Engine</span><span class="spec-value">1.5L Petrol</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Transmission</span><span class="spec-value">Automatic</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Seats</span><span class="spec-value">7</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Doors</span><span class="spec-value">5</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Boot Space</span><span class="spec-value">500L (1,200L folded)</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Fuel Economy</span><span class="spec-value">30 MPG / 40 KPG</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Mileage</span><span class="spec-value">12,000 KM</span></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Included Features</p>
+                                <ul class="feature-list">
+                                    <li><i class="bi bi-check2"></i>Air Conditioning</li>
+                                    <li><i class="bi bi-check2"></i>Bluetooth Connectivity</li>
+                                    <li><i class="bi bi-check2"></i>USB Charging Port</li>
+                                    <li><i class="bi bi-check2"></i>Cruise Control</li>
+                                    <li><i class="bi bi-check2"></i>All-Wheel Drive (AWD)</li>
+                                    <li><i class="bi bi-check2"></i>Roof Rails</li>
+                                    <li><i class="bi bi-check2"></i>Rear Camera</li>
+                                    <li><i class="bi bi-check2"></i>Parking Sensors</li>
+                                    <li><i class="bi bi-check2"></i>Heated Front Seats</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <p class="modal-section-label">Rental Rates</p>
+                            <div class="row g-3">
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">Per Day</div>
+                                        <div class="tier-price">£55</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">7+ Days</div>
+                                        <div class="tier-price">£38.50</div>
+                                        <div class="tier-save">Save 30%</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">28+ Days</div>
+                                        <div class="tier-price">£33</div>
+                                        <div class="tier-save">Save 40%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer car-modal-footer">
+                    <button type="button" class="btn-modal-close" data-bs-dismiss="modal">Close</button>
+                    <a href="mailto:email@email.com?subject=SUV Inquiry" class="btn-modal-quote">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Modal -->
+    <div class="modal fade" id="modalPremium" tabindex="-1" aria-labelledby="modalPremiumLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content car-modal">
+                <div class="modal-header car-modal-header">
+                    <div>
+                        <h5 class="modal-title" id="modalPremiumLabel">Premium</h5>
+                        <p class="modal-subtitle">From <strong>£60</strong> / day</p>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <img src="img/service4.jpg" alt="Premium" class="modal-car-img">
+                    <div class="p-4">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Specifications</p>
+                                <div class="specs-table">
+                                    <div class="spec-row modal-spec"><span class="spec-label">Engine</span><span class="spec-value">1.4L Petrol</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Transmission</span><span class="spec-value">Automatic</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Seats</span><span class="spec-value">5</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Doors</span><span class="spec-value">4</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Boot Space</span><span class="spec-value">450L</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Fuel Economy</span><span class="spec-value">29 MPG / 37 KPG</span></div>
+                                    <div class="spec-row modal-spec"><span class="spec-label">Mileage</span><span class="spec-value">9,000 KM</span></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="modal-section-label">Included Features</p>
+                                <ul class="feature-list">
+                                    <li><i class="bi bi-check2"></i>Full Leather Interior</li>
+                                    <li><i class="bi bi-check2"></i>Panoramic Sunroof</li>
+                                    <li><i class="bi bi-check2"></i>Air Conditioning</li>
+                                    <li><i class="bi bi-check2"></i>Bluetooth Connectivity</li>
+                                    <li><i class="bi bi-check2"></i>USB Charging Port</li>
+                                    <li><i class="bi bi-check2"></i>Cruise Control</li>
+                                    <li><i class="bi bi-check2"></i>Premium Sound System</li>
+                                    <li><i class="bi bi-check2"></i>Parking Sensors</li>
+                                    <li><i class="bi bi-check2"></i>Heated Front &amp; Rear Seats</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <p class="modal-section-label">Rental Rates</p>
+                            <div class="row g-3">
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">Per Day</div>
+                                        <div class="tier-price">£60</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">7+ Days</div>
+                                        <div class="tier-price">£42</div>
+                                        <div class="tier-save">Save 30%</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="price-tier">
+                                        <div class="tier-label">28+ Days</div>
+                                        <div class="tier-price">£36</div>
+                                        <div class="tier-save">Save 40%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer car-modal-footer">
+                    <button type="button" class="btn-modal-close" data-bs-dismiss="modal">Close</button>
+                    <a href="mailto:email@email.com?subject=Premium Car Inquiry" class="btn-modal-quote">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="main.js"></script>
