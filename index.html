@@ -5,357 +5,346 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Car Rentals</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="design.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbarContent" data-bs-offset="0">
+<body>
 
-    <!-- Navigation Bar -->
-    <nav class="navbar py-4 fs-5 navbar-expand-lg navbar-dark fixed-top">
-      <div class="container-fluid">
-        <a class="navbar-brand fs-3" href="https://cfunkz.github.io/BootstrapBusinessTemplate/">
-          <img src="img/logo.jpg" alt="Logo" style="max-height: 50px; max-width: 150px;">
-          Car Rentals
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarContent">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#services">Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#branches">Branches</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About Us</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="img/logo.jpg" alt="Logo" class="nav-logo">
+                Car Rentals
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto gap-1 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#branches">Branches</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link btn-nav-cta" href="#contact">Get a Quote</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </div>
     </nav>
 
-    <!-- Carousel -->
-    <div id="home">
-      <div id="pics" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#pics" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-          <button type="button" data-bs-target="#pics" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        </div>
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <img src="img/image1.jpg" class="d-block w-100" alt="1">
-            <div class="carousel-caption d-none d-md-block">
-              <h5>Fully Equipped</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-              <a href="#services" class="btn btn-secondary">Get Quote</a>
+    <!-- Hero -->
+    <section id="home" class="p-0">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
             </div>
-          </div>
-          <div class="carousel-item">
-            <img src="img/image2.jpg" class="d-block w-100" alt="2">
-            <div class="carousel-caption d-none d-md-block">
-              <h5>Choose from many options</h5>
-              <p>Amet tellus cras adipiscing enim eu turpis egestas pretium.</p>
-              <a href="#branches" class="btn btn-secondary">Find Us</a>
+            <div class="carousel-inner">
+                <div class="carousel-item hero-slide active">
+                    <img src="img/image1.jpg" class="hero-img d-block w-100" alt="Fleet">
+                    <div class="carousel-caption hero-caption">
+                        <span class="hero-tag">Premium Car Hire</span>
+                        <h1 class="hero-title">Drive in Comfort,<br>Arrive in Style</h1>
+                        <p class="hero-sub">Choose from our wide selection of vehicles for any occasion.</p>
+                        <div class="d-flex gap-3 justify-content-center flex-wrap">
+                            <a href="#services" class="btn-hero-accent">Explore Fleet</a>
+                            <a href="#contact" class="btn-hero-ghost">Get a Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item hero-slide">
+                    <img src="img/image2.jpg" class="hero-img d-block w-100" alt="Locations">
+                    <div class="carousel-caption hero-caption">
+                        <span class="hero-tag">3 European Locations</span>
+                        <h1 class="hero-title">Rentals Across<br>Europe</h1>
+                        <p class="hero-sub">Available in the UK, France and Belgium with flexible rental terms.</p>
+                        <div class="d-flex gap-3 justify-content-center flex-wrap">
+                            <a href="#branches" class="btn-hero-accent">Find a Branch</a>
+                            <a href="#contact" class="btn-hero-ghost">Get a Quote</a>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
         </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#pics" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#pics" data-bs-slide="next">
-          <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
-        </button>
-      </div>
-    </div>
+    </section>
 
-    <!-- SERVICES -->
-    <div id="services" class="section">
-      <h2>Services</h2>
-      <div class="container mt-5">
-          <div class="row">
+    <!-- Services -->
+    <section id="services" class="section-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading">Our Fleet</h2>
+                <p class="section-sub">Use the slider to calculate your rental cost. Discounts apply for 7+ and 28+ day rentals.</p>
+            </div>
+            <div class="row g-4">
 
-              <!-- SERVICE 1 CARD -->
-              <div class="col-md-6 col-lg-3 mb-4">
-                  <div class="card" id="cars">
-                      <img src="img/service1.jpg" class="card-img-top" alt="Image">
-                      <div class="card-body">
-                          <h5 class="card-title">Choose from many options</h5>
-                          <p class="card-text">Amet tellus cras adipiscing enim eu turpis egestas pretium.</p>
-                          <ul class="list-unstyled">
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Engine Size</span>
-                                <span class="badge bg-secondary">1.0L</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>MPG/KPG</span>
-                                <span class="badge bg-secondary">35/45</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Miles Driven</span>
-                                <span class="badge bg-secondary">10,000 KM</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Fuel Type</span>
-                                <span class="badge bg-secondary">Petrol</span>
-                            </li>
-                            <hr>
-                            <li>
-                              <h5><span class="badge bg-info text-dark" id="dayService1">1 Day</span></h5>
-                              <input type="range" id="daySlider1" class="form-range" min="1" max="30" value="1">
-                            </li>
-                            <h4><li class="badge bg-info text-dark">Price: <span class="badge bg-success" id="priceService1">£35.00</span></li></h4>
-                      </ul>
-                          <a href="#" class="btn">Learn More</a>
-                          <a href="mailto:email@email.com?subject=New Car1 Inquiry" class="btn">Quote</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card">
+                        <img src="img/service1.jpg" alt="Economy">
+                        <div class="p-4">
+                            <h5 class="card-name">Economy</h5>
+                            <p class="card-desc">Affordable and efficient for city driving.</p>
+                            <div class="specs-table mb-3">
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.0L</span></div>
+                                <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">35 / 45</span></div>
+                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">10,000 KM</span></div>
+                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
+                            </div>
+                            <div class="pricing-block mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="days-label" id="dayService1">1 Day</span>
+                                    <span class="price-display" id="priceService1">£35.00</span>
+                                </div>
+                                <input type="range" class="form-range" id="daySlider1" min="1" max="30" value="1">
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
+                                <a href="mailto:email@email.com?subject=Economy Car Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-              <!-- SERVICE 2 CARD -->
-              <div class="col-md-6 col-lg-3 mb-4">
-                  <div class="card" id="cars">
-                      <img src="img/service2.jpg" class="card-img-top" alt="Image">
-                      <div class="card-body">
-                          <h5 class="card-title">Choose from many options</h5>
-                          <p class="card-text">Amet tellus cras adipiscing enim eu turpis egestas pretium.</p>
-                          <ul class="list-unstyled">
-                              <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                  <span>Engine Size</span>
-                                  <span class="badge bg-secondary">1.4L</span>
-                              </li>
-                              <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                  <span>MPG/KPG</span>
-                                  <span class="badge bg-secondary">30/40</span>
-                              </li>
-                              <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                  <span>Miles Driven</span>
-                                  <span class="badge bg-secondary">15,000 KM</span>
-                              </li>
-                              <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                  <span>Fuel Type</span>
-                                  <span class="badge bg-secondary">Petrol</span>
-                              </li>
-                              <hr>
-                              <li>
-                                <h5><span class="badge bg-info text-dark" id="dayService2">1 Day</span></h5>
-                                <input type="range" id="daySlider2" class="form-range" min="1" max="30" value="1">
-                              </li>
-                              <h4><li class="badge bg-info text-dark">Price: <span class="badge bg-success" id="priceService2">£50.00</span></li></h4>
-                        </ul>
-                          <a href="#" class="btn">Learn More</a>
-                          <a href="mailto:email@email.com?subject=New Car2 Inquiry" class="btn">Quote</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card">
+                        <img src="img/service2.jpg" alt="Compact">
+                        <div class="p-4">
+                            <h5 class="card-name">Compact</h5>
+                            <p class="card-desc">Versatile and comfortable for all journeys.</p>
+                            <div class="specs-table mb-3">
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.4L</span></div>
+                                <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">30 / 40</span></div>
+                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">15,000 KM</span></div>
+                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
+                            </div>
+                            <div class="pricing-block mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="days-label" id="dayService2">1 Day</span>
+                                    <span class="price-display" id="priceService2">£50.00</span>
+                                </div>
+                                <input type="range" class="form-range" id="daySlider2" min="1" max="30" value="1">
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
+                                <a href="mailto:email@email.com?subject=Compact Car Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-              <!-- SERVICE 3 CARD -->
-              <div class="col-md-6 col-lg-3 mb-4">
-                  <div class="card" id="cars">
-                      <img src="img/service3.jpg" class="card-img-top" alt="Image">
-                      <div class="card-body">
-                          <h5 class="card-title">Choose from many options</h5>
-                          <p class="card-text">Amet tellus cras adipiscing enim eu turpis egestas pretium.</p>
-                          <ul class="list-unstyled">
-                            <li class="d-flex justify-content-between mb-1 bg-info badge bg-info text-dark">
-                                <span>Engine Size</span>
-                                <span class="badge bg-secondary">1.5L</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>MPG/KPG</span>
-                                <span class="badge bg-secondary">30/40</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Miles Driven</span>
-                                <span class="badge bg-secondary">12,000 KM</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Fuel Type</span>
-                                <span class="badge bg-secondary">Petrol</span>
-                            </li>
-                            <hr>
-                            <li>
-                              <h5><span class="badge bg-info text-dark" id="dayService3">1 Day</span></h5>
-                              <input type="range" id="daySlider3" class="form-range" min="1" max="30" value="1">
-                            </li>
-                            <h4><li class="badge bg-info text-dark">Price: <span class="badge bg-success" id="priceService3">£55.00</span></li></h4>
-                      </ul>
-                          <a href="#" class="btn">Learn More</a>
-                          <a href="mailto:email@email.com?subject=New Car3 Inquiry" class="btn">Quote</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card">
+                        <img src="img/service3.jpg" alt="SUV">
+                        <div class="p-4">
+                            <h5 class="card-name">SUV</h5>
+                            <p class="card-desc">Spacious and powerful for longer trips.</p>
+                            <div class="specs-table mb-3">
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.5L</span></div>
+                                <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">30 / 40</span></div>
+                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">12,000 KM</span></div>
+                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
+                            </div>
+                            <div class="pricing-block mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="days-label" id="dayService3">1 Day</span>
+                                    <span class="price-display" id="priceService3">£55.00</span>
+                                </div>
+                                <input type="range" class="form-range" id="daySlider3" min="1" max="30" value="1">
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
+                                <a href="mailto:email@email.com?subject=SUV Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-              <!-- SERVICE 4 CARD -->
-              <div class="col-md-6 col-lg-3 mb-4">
-                  <div class="card" id="cars">
-                      <img src="img/service4.jpg" class="card-img-top" alt="Image">
-                      <div class="card-body">
-                          <h5 class="card-title">Choose from many options</h5>
-                          <p class="card-text">Amet tellus cras adipiscing enim eu turpis egestas pretium.</p>
-                          <ul class="list-unstyled">
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Engine Size</span>
-                                <span class="badge bg-secondary">1.4L</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>MPG/KPG</span>
-                                <span class="badge bg-secondary">29/37</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Miles Driven</span>
-                                <span class="badge bg-secondary">9,000 KM</span>
-                            </li>
-                            <li class="d-flex justify-content-between mb-1 badge bg-info text-dark">
-                                <span>Fuel Type</span>
-                                <span class="badge bg-secondary">Petrol</span>
-                            </li>
-                            <hr>
-                            <li>
-                              <h5><span class="badge bg-info text-dark" id="dayService4">1 Day</span></h5>
-                              <input type="range" id="daySlider4" class="form-range" min="1" max="30" value="1">
-                          </li>
-                          <h4><li class="badge bg-info text-dark">Price: <span class="badge bg-success" id="priceService4">£60.00</span></li></h4>
-                      </ul>
-                          <a href="#" class="btn">Learn More</a>
-                          <a href="mailto:email@email.com?subject=New Car4 Inquiry" class="btn">Quote</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card">
+                        <img src="img/service4.jpg" alt="Premium">
+                        <div class="p-4">
+                            <h5 class="card-name">Premium</h5>
+                            <p class="card-desc">Luxury experience for business or leisure.</p>
+                            <div class="specs-table mb-3">
+                                <div class="spec-row"><span class="spec-label">Engine</span><span class="spec-value">1.4L</span></div>
+                                <div class="spec-row"><span class="spec-label">MPG / KPG</span><span class="spec-value">29 / 37</span></div>
+                                <div class="spec-row"><span class="spec-label">Mileage</span><span class="spec-value">9,000 KM</span></div>
+                                <div class="spec-row"><span class="spec-label">Fuel</span><span class="spec-value">Petrol</span></div>
+                            </div>
+                            <div class="pricing-block mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="days-label" id="dayService4">1 Day</span>
+                                    <span class="price-display" id="priceService4">£60.00</span>
+                                </div>
+                                <input type="range" class="form-range" id="daySlider4" min="1" max="30" value="1">
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-outline-accent flex-fill btn-sm">Details</a>
+                                <a href="mailto:email@email.com?subject=Premium Car Inquiry" class="btn btn-accent flex-fill btn-sm">Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-          </div>
-      </div>
-    </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- BRANCHES -->
-    <div id="branches" class="section">
-      <h2>Branches</h2>
-      <div class="container mt-5">
-          <div class="row">
+    <!-- Branches -->
+    <section id="branches" class="section-dark">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading light">Our Locations</h2>
+                <p class="section-sub">Find your nearest branch across Europe.</p>
+            </div>
+            <div class="row g-4">
 
-              <!-- UK BRANCH CARD -->
-              <div class="col-md-6 col-lg-4 mb-4">
-                  <div class="card">
-                      <div class="card-body">
-                          <h5 class="card-title">UK Branch</h5>
-                          <div class="map-container">
-                              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.565744789377!2d-0.12775834999999998!3d51.5073509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604ce59c34b0f%3A0x0a12684746ecfc9a!2sLondon%2C%20UK!5e0!3m2!1sen!2sus!4v1648027967845!5m2!1sen!2sus" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                          </div>
-                          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
-                          <a href="https://www.google.com/maps/place/London,+UK" class="btn btn-primary">View Details</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-4">
+                    <div class="branch-card">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.565744789377!2d-0.12775834999999998!3d51.5073509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604ce59c34b0f%3A0x0a12684746ecfc9a!2sLondon%2C%20UK!5e0!3m2!1sen!2sus!4v1648027967845!5m2!1sen!2sus" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        <div class="p-4">
+                            <h5 class="branch-name"><i class="bi bi-geo-alt-fill me-2"></i>UK — London</h5>
+                            <p class="branch-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
+                            <a href="https://www.google.com/maps/place/London,+UK" class="btn btn-sm btn-outline-light">View on Map</a>
+                        </div>
+                    </div>
+                </div>
 
-              <!-- FRANCE BRANCH CARD -->
-              <div class="col-md-6 col-lg-4 mb-4">
-                  <div class="card">
-                      <div class="card-body">
-                          <h5 class="card-title">France Branch</h5>
-                          <div class="map-container">
-                              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10422.227025517408!2d2.3522225499999998!3d48.856614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sen!2sus!4v1648028084804!5m2!1sen!2sus" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                          </div>
-                          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
-                          <a href="https://www.google.com/maps/place/Paris,+France" class="btn btn-primary">View Details</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-4">
+                    <div class="branch-card">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10422.227025517408!2d2.3522225499999998!3d48.856614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sen!2sus!4v1648028084804!5m2!1sen!2sus" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        <div class="p-4">
+                            <h5 class="branch-name"><i class="bi bi-geo-alt-fill me-2"></i>France — Paris</h5>
+                            <p class="branch-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
+                            <a href="https://www.google.com/maps/place/Paris,+France" class="btn btn-sm btn-outline-light">View on Map</a>
+                        </div>
+                    </div>
+                </div>
 
-              <!-- BELGIUM BRANCH CARD -->
-              <div class="col-md-6 col-lg-4 mb-4">
-                  <div class="card">
-                      <div class="card-body">
-                          <h5 class="card-title">Belgium Branch</h5>
-                          <div class="map-container">
-                              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d250727.45220057998!2d4.399708099999999!3d50.8503463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3f6b1c090f931%3A0x9524c2a6ec27f3f6!2sBrussels%2C%20Belgium!5e0!3m2!1sen!2sus!4v1648028176255!5m2!1sen!2sus" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                          </div>
-                          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
-                          <a href="https://www.google.com/maps/place/Brussels,+Belgium" class="btn btn-primary">View Details</a>
-                      </div>
-                  </div>
-              </div>
+                <div class="col-md-4">
+                    <div class="branch-card">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d250727.45220057998!2d4.399708099999999!3d50.8503463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3f6b1c090f931%3A0x9524c2a6ec27f3f6!2sBrussels%2C%20Belgium!5e0!3m2!1sen!2sus!4v1648028176255!5m2!1sen!2sus" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        <div class="p-4">
+                            <h5 class="branch-name"><i class="bi bi-geo-alt-fill me-2"></i>Belgium — Brussels</h5>
+                            <p class="branch-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce commodo augue eget diam convallis hendrerit.</p>
+                            <a href="https://www.google.com/maps/place/Brussels,+Belgium" class="btn btn-sm btn-outline-light">View on Map</a>
+                        </div>
+                    </div>
+                </div>
 
-          </div>
-      </div>
-    </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- About Us -->
-    <div id="about" class="section">
-      <h2>About Us</h2>
-      <div class="container mt-5">
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur, odio ac hendrerit sollicitudin, justo ipsum fermentum libero, a pharetra nisi lorem nec lectus. Nulla facilisi. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Duis lobortis fringilla vestibulum. Vestibulum tincidunt eros ac justo feugiat, eget ullamcorper eros volutpat. Integer lobortis, lectus quis ultricies elementum, felis purus mattis mauris, quis fringilla felis libero nec dolor. Phasellus gravida metus id eros congue aliquam.</p>
-          <img src="img/about.jpg" class="img-fluid rounded img-thumbnail" alt="About Us Image">
-      </div>
-    </div>
+    <!-- About -->
+    <section id="about" class="section-light">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h2 class="section-heading text-start">About Us</h2>
+                    <p class="lead text-muted mb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur, odio ac hendrerit sollicitudin, justo ipsum fermentum libero, a pharetra nisi lorem nec lectus.</p>
+                    <p class="text-muted mb-4">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Duis lobortis fringilla vestibulum. Vestibulum tincidunt eros ac justo feugiat, eget ullamcorper eros volutpat.</p>
+                    <div class="row g-3 mb-4">
+                        <div class="col-4">
+                            <div class="stat-box">
+                                <div class="stat-num">500+</div>
+                                <div class="stat-label">Vehicles</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-box">
+                                <div class="stat-num">3</div>
+                                <div class="stat-label">Locations</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-box">
+                                <div class="stat-num">10+</div>
+                                <div class="stat-label">Years</div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-accent">Get in Touch</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="img/about.jpg" alt="About Us" class="about-img rounded-3">
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Contact -->
-    <div id="contact" class="section">
-      <h2>Contact</h2>
-      <div class="container d-flex justify-content-center mt-5">
-        <div class="col-lg-6">
-          <form class="card p-4" id="contactform">
-            <div class="row mb-3">
-              <div class="col">
-                <input type="text" class="form-control" placeholder="First Name" required>
-              </div>
-              <div class="col">
-                <input type="text" class="form-control" placeholder="Last Name" required>
-              </div>
+    <section id="contact" class="section-dark">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-heading light">Contact Us</h2>
+                <p class="section-sub">We'll get back to you within 24 hours.</p>
             </div>
-            <div class="mb-3">
-              <input type="email" class="form-control" placeholder="E-Mail" required>
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <form class="contact-form" id="contactform">
+                        <div class="row g-3 mb-3">
+                            <div class="col"><input type="text" class="form-control" placeholder="First Name" required></div>
+                            <div class="col"><input type="text" class="form-control" placeholder="Last Name" required></div>
+                        </div>
+                        <div class="mb-3"><input type="email" class="form-control" placeholder="Email Address" required></div>
+                        <div class="mb-3"><input type="tel" class="form-control" placeholder="Phone Number" required></div>
+                        <div class="mb-3">
+                            <select class="form-select" required>
+                                <option value="">Select Inquiry Type</option>
+                                <option value="quote">Quote</option>
+                                <option value="current_customer">Current Customer</option>
+                                <option value="employment">Employment</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-4"><textarea class="form-control" rows="4" placeholder="Your message..."></textarea></div>
+                        <button type="submit" class="btn btn-accent w-100 py-3">Send Message</button>
+                    </form>
+                </div>
             </div>
-            <div class="mb-3">
-              <input type="tel" class="form-control" placeholder="Phone Number" required>
-            </div>
-            <div class="mb-3">
-              <select class="form-select" required>
-                <option value="">Select Inquiry Type</option>
-                <option value="quote">Quote</option>
-                <option value="current_customer">Current Customer</option>
-                <option value="employment">Employment</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-            <div class="mb-3">
-              <textarea class="form-control" rows="4" placeholder="Message"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Submit</button>
-          </form>
         </div>
-      </div>
-    </div>
+    </section>
 
-    <button id="backToTopBtn" class="btn" style="display: none;">
-      <span>
-        &#9650;
-      </span>
+    <button id="backToTopBtn" title="Back to top">
+        <i class="bi bi-arrow-up"></i>
     </button>
-  
-    <footer class="py-3" style="background-color: #0A2949; color: #F0F0F0;">
-      <ul class="nav justify-content-center pb-3 mb-3">
-        <li class="nav-item"><a href="#home" class="nav-link px-2" style="color: #F0F0F0;">Home</a></li>
-        <li class="nav-item"><a href="#services" class="nav-link px-2" style="color: #F0F0F0;">Services</a></li>
-        <li class="nav-item"><a href="#branches" class="nav-link px-2" style="color: #F0F0F0;">Branches</a></li>
-        <li class="nav-item"><a href="#about" class="nav-link px-2" style="color: #F0F0F0;">About Us</a></li>
-        <li class="nav-item"><a href="#contact" class="nav-link px-2" style="color: #F0F0F0;">Contact</a></li>
-        <li class="nav-item"><a href="#contact" class="nav-link px-2" style="color: #F0F0F0;">Employment</a></li>
-      </ul>
-      <p class="text-center">© 2024 Designed By <a href="https://github.com/cfunkz">cFunkz</a></p>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <a href="#home" class="footer-brand">
+                        <img src="img/logo.jpg" alt="Logo" class="footer-logo">
+                        Car Rentals
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <ul class="nav justify-content-md-end">
+                        <li class="nav-item"><a href="#home" class="nav-link footer-link">Home</a></li>
+                        <li class="nav-item"><a href="#services" class="nav-link footer-link">Services</a></li>
+                        <li class="nav-item"><a href="#branches" class="nav-link footer-link">Branches</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link footer-link">About</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link footer-link">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <p class="text-center footer-copy mb-0">© 2024 Car Rentals. Designed by <a href="https://github.com/cfunkz" class="footer-credit">cFunkz</a></p>
+        </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="main.js"></script>
-
 </body>
 </html>
