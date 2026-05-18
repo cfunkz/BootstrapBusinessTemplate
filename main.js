@@ -1,85 +1,54 @@
-var services = [
-    {
-        dayId: 'dayService4',
-        priceId: 'priceService4',
-        slider: 'daySlider4',
-        price: 60
-    },
-    {
-        dayId: 'dayService3',
-        priceId: 'priceService3',
-        slider: 'daySlider3',
-        price: 55
-    },
-    {
-        dayId: 'dayService2',
-        priceId: 'priceService2',
-        slider: 'daySlider2',
-        price: 50
-    },
-    {
-        dayId: 'dayService1',
-        priceId: 'priceService1',
-        slider: 'daySlider1',
-        price: 35
-    }
+const services = [
+    { dayId: 'dayService1', priceId: 'priceService1', slider: 'daySlider1', price: 35 },
+    { dayId: 'dayService2', priceId: 'priceService2', slider: 'daySlider2', price: 50 },
+    { dayId: 'dayService3', priceId: 'priceService3', slider: 'daySlider3', price: 55 },
+    { dayId: 'dayService4', priceId: 'priceService4', slider: 'daySlider4', price: 60 }
 ];
 
-var discountWeek = 0.7;
-var discountMonth = 0.6;
+const DISCOUNT_WEEK  = 0.7;
+const DISCOUNT_MONTH = 0.6;
 
-document.addEventListener('DOMContentLoaded', function() {
-    var sliders = document.querySelectorAll('.form-range');
-    sliders.forEach(function(slider) { //For each slider in sliders (slider)
-        slider.addEventListener('input', function() { //Add event listener to the "input"
-            var sliderValue = this.value; //Gets the slider value 
-            var sliderId = this.id; //Gets the "ID" name of the slider which changed value
-            updatePrice(sliderValue, sliderId); //Call updatePrice
-        });
+document.addEventListener('DOMContentLoaded', () => {
+
+    // Price sliders
+    document.querySelectorAll('.form-range').forEach(slider => {
+        slider.addEventListener('input', () => updatePrice(slider.value, slider.id));
     });
 
-    function updatePrice(sliderValue, sliderId) {
-        services.forEach(function(service) { //For each service in services (service)
-            if (service.slider === sliderId) { // If service.slider equals sliderId recieved from updatePrice call
-                if (sliderValue >= 28) {
-                    totalPrice = sliderValue * (service.price * discountMonth); //get price and update priceService1 with 40% discount 28 days
-                }
-                else if (sliderValue >= 7) {
-                    totalPrice = sliderValue * (service.price * discountWeek); //get price and update priceService1 with 30% discount 7 days
-                }
-                else {
-                    totalPrice = sliderValue * service.price; 
-                }
-                document.getElementById(service.dayId).textContent = sliderValue + ' Days'; // get slider and update dayService1
-                document.getElementById(service.priceId).textContent = '£' + totalPrice.toFixed(2); //update the UI component to 2 decimals
-            }
-        });
+    function updatePrice(days, sliderId) {
+        const service = services.find(s => s.slider === sliderId);
+        if (!service) return;
+        const rate  = days >= 28 ? DISCOUNT_MONTH : days >= 7 ? DISCOUNT_WEEK : 1;
+        const total = days * service.price * rate;
+        document.getElementById(service.dayId).textContent  = days + ' Day' + (days > 1 ? 's' : '');
+        document.getElementById(service.priceId).textContent = '£' + total.toFixed(2);
     }
-});
-$(document).ready(function() {
-    $('a').on('click', function(clickevent) {
-        clickevent.preventDefault(); // Prevent default link
-        var targetId = $(this).attr('href'); // Get the target section ID from the "href" of the clicked link
-        var offsetTop = $(targetId).offset().top; // Calculate the top offset of the target section
-        $('html, body').animate({
-            scrollTop: offsetTop // Scroll effect
-        }, 800); // Duration
+
+    // Navbar compact on scroll
+    const nav = document.getElementById('mainNav');
+    const backBtn = document.getElementById('backToTopBtn');
+
+    window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        nav.classList.toggle('scrolled', y > 50);
+        backBtn.style.display = y > 400 ? 'flex' : 'none';
     });
 
-    $(window).on('scroll', function() {
-        var navHeight = $('.navbar').outerHeight();
-        var scrollTop = $(this).scrollTop();
-        if (scrollTop > navHeight) {
-            $('.navbar').fadeOut();
-            $('#backToTopBtn').fadeIn();
-        } else {
-            $('.navbar').fadeIn();
-            $('#backToTopBtn').fadeOut();
-        }
+    // Back to top
+    backBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Highlight active nav link on scroll
+    const sections  = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('.navbar-nav .nav-link[href^="#"]');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(sec => {
+            if (window.scrollY >= sec.offsetTop - 90) current = sec.id;
+        });
+        navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+        });
     });
-    
-    $('#backToTopBtn').click(function(){
-        $('html, body').animate({scrollTop : 0},800);
-        return false;
-    });
+
 });
